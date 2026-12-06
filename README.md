@@ -1,0 +1,15 @@
+# Qiansheng Bian
+
+I’m a Financial Mathematics undergraduate at the University of International Business and Economics. My interests are systematic equity research, portfolio construction, and trade execution. I’m especially interested in when a better forecast leads to a better portfolio decision after trading costs.
+
+## Quantitative finance projects
+
+| Project | Research question |
+| --- | --- |
+| [Portfolio Rebalancing Lab](https://github.com/Sebastian-Bian/portfolio-rebalancing-lab) | How do time-weighted and forecast-volume-weighted schedules compare on completion and implementation shortfall for the same target trades? |
+| [Option Pricing Lab](https://github.com/Sebastian-Bian/option-pricing-lab) | How quickly do finite-difference European option prices converge to the Black–Scholes benchmark? |
+| [Point-in-Time Equity Research](https://github.com/Sebastian-Bian/point-in-time-equity-research) | How do signal timing, next-open execution, and fees affect a synthetic cross-sectional momentum backtest? |
+
+Each project includes a benchmark, a reproducible experiment, and tests for the assumptions that drive the result.
+
+[LinkedIn](https://www.linkedin.com/in/qiansheng-bian-4470503b0/)
