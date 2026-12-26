@@ -12,6 +12,10 @@ I’m a Financial Mathematics undergraduate at the University of International B
 
 Each project includes a benchmark, a reproducible experiment, and tests for the assumptions that drive the result.
 
+## Quantitative finance research
+
+[Quant Atlas](https://sebastian-bian.github.io/quant-research-observatory/) tracks journals, working papers and institutional releases. Its Chinese-language research notes compare each selected paper with a baseline and propose a replication test. The [repository](https://github.com/Sebastian-Bian/quant-research-observatory) includes a self-study path for empirical and mathematical finance, a review rubric and the data pipeline.
+
 ## AI self-study
 
 [Frontier AI Lab](https://github.com/Sebastian-Bian/frontier-ai-lab) is a Chinese-language course that connects probability and numerical methods to language model training and evaluation. The CPU experiments follow a small Transformer from pretraining through fine-tuning, then test how changes in data, compute, and evaluation affect the results.
