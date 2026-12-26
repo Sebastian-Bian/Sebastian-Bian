@@ -12,4 +12,8 @@ I’m a Financial Mathematics undergraduate at the University of International B
 
 Each project includes a benchmark, a reproducible experiment, and tests for the assumptions that drive the result.
 
+## AI self-study
+
+[Frontier AI Lab](https://github.com/Sebastian-Bian/frontier-ai-lab) is a Chinese-language course that connects probability and numerical methods to language model training and evaluation. The CPU experiments follow a small Transformer from pretraining through fine-tuning, then test how changes in data, compute, and evaluation affect the results.
+
 [LinkedIn](https://www.linkedin.com/in/qiansheng-bian-4470503b0/)
