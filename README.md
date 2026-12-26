@@ -16,6 +16,10 @@ Each project includes a benchmark, a reproducible experiment, and tests for the 
 
 [Quant Atlas](https://sebastian-bian.github.io/quant-research-observatory/) tracks journals, working papers and institutional releases. Its Chinese-language research notes compare each selected paper with a baseline and propose a replication test. The [repository](https://github.com/Sebastian-Bian/quant-research-observatory) includes a self-study path for empirical and mathematical finance, a review rubric and the data pipeline.
 
+## AI frontier research
+
+[AI Atlas](https://sebastian-bian.github.io/ai-research-observatory/) tracks model releases, papers, engineering, evaluations, industry developments and governance. Its [AI × quantitative finance section](https://sebastian-bian.github.io/ai-research-observatory/#qf) separates results on financial tasks from ideas that still need testing. The Chinese-language reviews link to primary sources and suggest experiments with explicit baselines and failure criteria. [Source code and review methods](https://github.com/Sebastian-Bian/ai-research-observatory).
+
 ## AI self-study
 
 [Frontier AI Lab](https://github.com/Sebastian-Bian/frontier-ai-lab) is a Chinese-language course that connects probability and numerical methods to language model training and evaluation. The CPU experiments follow a small Transformer from pretraining through fine-tuning, then test how changes in data, compute, and evaluation affect the results.
